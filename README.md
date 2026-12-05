@@ -15,6 +15,7 @@ By [@HaidarAlg](https://github.com/HaidarAlg).
 | Issue: hydrate temperature with MEG is too low | [equinor/neqsim#5608](https://github.com/equinor/neqsim/issues/5608) |
 | Issue: ice-hydrate-vapour equilibrium not modelled | [equinor/neqsim#5609](https://github.com/equinor/neqsim/issues/5609) |
 | Discussion | [equinor/neqsim#5610](https://github.com/equinor/neqsim/discussions/5610) |
+| Ice + hydrate + vapour model (fixes #5609): ice-region AADT 6.44 K to 0.55 K | [equinor/neqsim#5616](https://github.com/equinor/neqsim/pull/5616) |
 
 ## Scope
 
@@ -43,12 +44,13 @@ from in `project_kit/data/sources/direct_transcriptions.csv`.
 |---|---:|---:|---|
 | Methane + water (Lw-H-V), 2.5-150 MPa | 430 | 0.207 | 0.206 / 0.235 / 0.166 (419 points) |
 | Methane + MEG, 6.9-65 wt% | 61 | 0.719 | 0.719 / 0.419 / 0.940 |
-| Methane + ice (I-H-V), 244-273 K | 19 | 6.44 | not modelled by NeqSim (MultiFlash 0.73, CSMGem 0.53) |
+| Methane + ice (I-H-V), 244-273 K | 19 | 6.44 (0.55 with [#5616](https://github.com/equinor/neqsim/pull/5616)) | 6.44 / 0.73 / 0.53; with the ice model 0.55 |
 
 1. For methane + water NeqSim is better than MultiFlash on these data and a little behind CSMGem, with a
    cold bias that grows to about −0.6 K above 100 MPa.
 2. With MEG NeqSim is too cold: about −0.3 K at 10 wt% and −0.9 to −1.3 K at 20-50 wt%, across five papers.
-3. Below 0 °C without inhibitor NeqSim follows the metastable liquid-water branch (errors up to 19 K).
+3. Below 0 °C without inhibitor NeqSim 3.30.0 follows the metastable liquid-water branch (errors up to 19 K).
+   The ice model in [#5616](https://github.com/equinor/neqsim/pull/5616) brings these 19 points to 0.55 K.
 4. Classic SRK with the PVTsim hydrate parameters is not usable with MEG (errors of several kelvin).
 5. NeqSim's benchmark gallery listed 14.0 °C at 100 bar for methane; measured data give about 12.9 °C.
 
