@@ -1,0 +1,4 @@
+# GitHub language statistics (linguist): notebooks are rendered documentation, not source code,
+# and pr/ holds copies of the files submitted upstream.
+*.ipynb linguist-documentation
+pr/** linguist-vendored
