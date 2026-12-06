@@ -1,0 +1,14 @@
+{
+ "form": "constant",
+ "groups": [
+  "freezing",
+  "fujita",
+  "boiling"
+ ],
+ "cpakij_SRK": -0.10788373560429385,
+ "cpakijT_SRK": 0.0,
+ "KIJTType": 0,
+ "cost_start": 10.487550305964572,
+ "cost": 2.2363572168794565,
+ "nfev": 8
+}

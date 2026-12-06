@@ -7,3 +7,8 @@ papers/
 repos/
 *.pdf
 *.tmp
+benchmark/meg/sources/
+benchmark/meg/issue-methane-water-MEG.csv
+benchmark/meg/semenov_new.csv
+benchmark/meg/semenov_run.log
+benchmark/meg/results_*.csv
