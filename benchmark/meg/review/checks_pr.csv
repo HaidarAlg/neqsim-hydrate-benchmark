@@ -1,0 +1,118 @@
+group,case,model,quantity,value
+order,freezing 30 wt% MEG,SRK-CPA,water first T_K,258.7861332
+order,freezing 30 wt% MEG,SRK-CPA,MEG first T_K,258.7861332
+order,bubble x_w=0.5 101.3 kPa,SRK-CPA,water first T_K,394.0636213
+order,bubble x_w=0.5 101.3 kPa,SRK-CPA,MEG first T_K,394.0636213
+order,methane hydrate 30 wt% MEG 78.6 bara,SRK-CPA,methane-water-MEG T_K,273.7446930
+order,methane hydrate 30 wt% MEG 78.6 bara,SRK-CPA,MEG-water-methane T_K,273.7446930
+order,freezing 30 wt% MEG,e-CPA,water first T_K,258.7861329
+order,freezing 30 wt% MEG,e-CPA,MEG first T_K,258.7861329
+order,bubble x_w=0.5 101.3 kPa,e-CPA,water first T_K,394.0636213
+order,bubble x_w=0.5 101.3 kPa,e-CPA,MEG first T_K,394.0636213
+order,methane hydrate 30 wt% MEG 78.6 bara,e-CPA,methane-water-MEG T_K,273.7446930
+order,methane hydrate 30 wt% MEG 78.6 bara,e-CPA,MEG-water-methane T_K,273.7446930
+order,freezing 30 wt% MEG,CPA-MM,water first T_K,258.7861332
+order,freezing 30 wt% MEG,CPA-MM,MEG first T_K,258.7861332
+order,bubble x_w=0.5 101.3 kPa,CPA-MM,water first T_K,394.0636213
+order,bubble x_w=0.5 101.3 kPa,CPA-MM,MEG first T_K,394.0636213
+order,methane hydrate 30 wt% MEG 78.6 bara,CPA-MM,methane-water-MEG T_K,273.7446930
+order,methane hydrate 30 wt% MEG 78.6 bara,CPA-MM,MEG-water-methane T_K,273.7446930
+pairs,methane/water/MEG flash 280 K 70 bara,SRK-CPA,gas water,0.0001311223066
+pairs,methane/water/MEG flash 280 K 70 bara,SRK-CPA,gas MEG,2.622622707e-07
+pairs,methane/water/MEG flash 280 K 70 bara,SRK-CPA,aqueous methane,0.003188104862
+pairs,TEG contactor methane/water/TEG 303 K 70 bara,SRK-CPA,gas water,2.305724258e-05
+pairs,TEG contactor methane/water/TEG 303 K 70 bara,SRK-CPA,gas TEG,8.425657858e-08
+pairs,TEG contactor methane/water/TEG 303 K 70 bara,SRK-CPA,aqueous methane,0.02596976249
+pairs,methane/water/TEG/MEG flash 290 K 50 bara,SRK-CPA,gas water,0.0001565142318
+pairs,methane/water/TEG/MEG flash 290 K 50 bara,SRK-CPA,gas TEG,4.556123524e-09
+pairs,methane/water/TEG/MEG flash 290 K 50 bara,SRK-CPA,gas MEG,8.123259070e-07
+pairs,methane/water/TEG/MEG flash 290 K 50 bara,SRK-CPA,aqueous methane,0.009364977976
+pairs,TEG contactor, reversed order,SRK-CPA,gas water,2.305724258e-05
+pairs,TEG contactor, reversed order,SRK-CPA,gas TEG,8.425657858e-08
+pairs,TEG contactor, reversed order,SRK-CPA,aqueous methane,0.02596976249
+pairs,TEG-water bubble 1.013 bar x_w=0.2,SRK-CPA,T_K,434.6344042
+pairs,methane/water/MEG flash 280 K 70 bara,e-CPA,gas water,0.0001311223066
+pairs,methane/water/MEG flash 280 K 70 bara,e-CPA,gas MEG,2.622622706e-07
+pairs,methane/water/MEG flash 280 K 70 bara,e-CPA,aqueous methane,0.003188104862
+pairs,TEG contactor methane/water/TEG 303 K 70 bara,e-CPA,gas water,2.305724258e-05
+pairs,TEG contactor methane/water/TEG 303 K 70 bara,e-CPA,gas TEG,8.425657862e-08
+pairs,TEG contactor methane/water/TEG 303 K 70 bara,e-CPA,aqueous methane,0.02596976249
+pairs,methane/water/TEG/MEG flash 290 K 50 bara,e-CPA,gas water,0.0001565142318
+pairs,methane/water/TEG/MEG flash 290 K 50 bara,e-CPA,gas TEG,4.556123524e-09
+pairs,methane/water/TEG/MEG flash 290 K 50 bara,e-CPA,gas MEG,8.123259069e-07
+pairs,methane/water/TEG/MEG flash 290 K 50 bara,e-CPA,aqueous methane,0.009364977976
+pairs,TEG contactor, reversed order,e-CPA,gas water,2.305724258e-05
+pairs,TEG contactor, reversed order,e-CPA,gas TEG,8.425657862e-08
+pairs,TEG contactor, reversed order,e-CPA,aqueous methane,0.02596976249
+pairs,TEG-water bubble 1.013 bar x_w=0.2,e-CPA,T_K,434.6344042
+pairs,methane/water/MEG flash 280 K 70 bara,CPA-MM,gas water,0.0001311223066
+pairs,methane/water/MEG flash 280 K 70 bara,CPA-MM,gas MEG,2.622622707e-07
+pairs,methane/water/MEG flash 280 K 70 bara,CPA-MM,aqueous methane,0.003188104862
+pairs,TEG contactor methane/water/TEG 303 K 70 bara,CPA-MM,gas water,2.324042590e-05
+pairs,TEG contactor methane/water/TEG 303 K 70 bara,CPA-MM,gas TEG,1.143380490e-07
+pairs,TEG contactor methane/water/TEG 303 K 70 bara,CPA-MM,aqueous methane,0.02738322862
+pairs,methane/water/TEG/MEG flash 290 K 50 bara,CPA-MM,gas water,0.0001580227625
+pairs,methane/water/TEG/MEG flash 290 K 50 bara,CPA-MM,gas TEG,6.537888254e-09
+pairs,methane/water/TEG/MEG flash 290 K 50 bara,CPA-MM,gas MEG,8.173257447e-07
+pairs,methane/water/TEG/MEG flash 290 K 50 bara,CPA-MM,aqueous methane,0.009759582442
+pairs,TEG contactor, reversed order,CPA-MM,gas water,2.324042590e-05
+pairs,TEG contactor, reversed order,CPA-MM,gas TEG,1.143380490e-07
+pairs,TEG contactor, reversed order,CPA-MM,aqueous methane,0.02738322862
+pairs,TEG-water bubble 1.013 bar x_w=0.2,CPA-MM,T_K,434.6463144
+co2-brine-57,NaCl5#1 1.149 MPa,CPA-MM,T_K (measured 270.7),270.8522930
+co2-brine-57,NaCl5#2 1.736 MPa,CPA-MM,T_K (measured 274.2),274.1931673
+co2-brine-57,NaCl5#3 2.180 MPa,CPA-MM,T_K (measured 275.9),275.9521640
+co2-brine-57,NaCl5#4 2.599 MPa,CPA-MM,T_K (measured 277.3),277.2497237
+co2-brine-57,NaCl5#5 3.243 MPa,CPA-MM,T_K (measured 278.9),278.7832688
+co2-brine-57,NaCl5#6 4.226 MPa,CPA-MM,T_K (measured 280.6),280.4028788
+co2-brine-57,NaCl10#7 0.994 MPa,CPA-MM,T_K (measured 266.9),267.0609547
+co2-brine-57,NaCl10#8 1.390 MPa,CPA-MM,T_K (measured 269.7),269.8003110
+co2-brine-57,NaCl10#9 1.882 MPa,CPA-MM,T_K (measured 272.3),272.1894723
+co2-brine-57,NaCl10#10 2.479 MPa,CPA-MM,T_K (measured 274.4),274.2490696
+co2-brine-57,NaCl15#11 1.200 MPa,CPA-MM,T_K (measured 266.25),265.4273594
+co2-brine-57,NaCl15#12 7.570 MPa,CPA-MM,T_K (measured 274.15),273.7369654
+co2-brine-57,NaCl15#13 19.477 MPa,CPA-MM,T_K (measured 275.75),274.8111180
+co2-brine-57,NaCl20#14 0.896 MPa,CPA-MM,T_K (measured 259.95),259.2668946
+co2-brine-57,NaCl20#15 1.503 MPa,CPA-MM,T_K (measured 264.05),263.3573332
+co2-brine-57,NaCl20#16 2.248 MPa,CPA-MM,T_K (measured 267.15),266.3564709
+co2-brine-57,NaCl20#17 6.026 MPa,CPA-MM,T_K (measured 269.45),268.7919768
+co2-brine-57,NaCl20#18 8.832 MPa,CPA-MM,T_K (measured 270.05),269.0560475
+co2-brine-57,NaCl20#19 8.846 MPa,CPA-MM,T_K (measured 270.25),269.0573278
+co2-brine-57,NaCl20#20 16.830 MPa,CPA-MM,T_K (measured 270.55),269.7405535
+co2-brine-57,NaCl23#21 0.703 MPa,CPA-MM,T_K (measured 254.75),254.7430511
+co2-brine-57,NaCl23#22 1.434 MPa,CPA-MM,T_K (measured 260.75),260.3470207
+co2-brine-57,NaCl23#23 2.848 MPa,CPA-MM,T_K (measured 265.95),265.1585601
+co2-brine-57,NaCl23#24 28.924 MPa,CPA-MM,T_K (measured 269.75),267.2363325
+co2-brine-57,NaCl25#25 1.875 MPa,CPA-MM,T_K (measured 261.75),260.4190883
+co2-brine-57,NaCl25#26 4.592 MPa,CPA-MM,T_K (measured 263.85),262.9134255
+co2-brine-57,NaCl25#27 7.219 MPa,CPA-MM,T_K (measured 264.05),263.1445407
+co2-brine-57,NaCl25#28 12.038 MPa,CPA-MM,T_K (measured 264.95),263.5419501
+co2-brine-57,NaCl25#29 29.316 MPa,CPA-MM,T_K (measured 265.75),264.7825234
+co2-brine-57,Brine2#30 1.234 MPa,CPA-MM,T_K (measured 267.95),267.8604628
+co2-brine-57,Brine2#31 1.758 MPa,CPA-MM,T_K (measured 271.35),270.6866605
+co2-brine-57,Brine2#32 2.482 MPa,CPA-MM,T_K (measured 273.25),273.2855369
+co2-brine-57,Brine2#33 7.626 MPa,CPA-MM,T_K (measured 277.25),276.5156576
+co2-brine-57,Brine2#34 14.617 MPa,CPA-MM,T_K (measured 277.75),277.1969314
+co2-brine-57,Brine2#35 19.995 MPa,CPA-MM,T_K (measured 278.15),277.6661023
+co2-brine-57,Brine2#36 27.165 MPa,CPA-MM,T_K (measured 278.65),278.2411099
+co2-brine-57,Brine2#37 34.198 MPa,CPA-MM,T_K (measured 279.55),278.7628326
+co2-brine-57,Brine4#38 1.420 MPa,CPA-MM,T_K (measured 268.75),267.8018636
+co2-brine-57,Brine4#39 3.006 MPa,CPA-MM,T_K (measured 274.55),273.4084551
+co2-brine-57,Brine4#40 18.802 MPa,CPA-MM,T_K (measured 277.25),276.0987896
+co2-brine-57,Brine4#41 24.711 MPa,CPA-MM,T_K (measured 277.55),276.5779040
+co2-brine-57,Brine4#42 27.551 MPa,CPA-MM,T_K (measured 277.75),276.7965509
+co2-brine-57,Brine4#43 34.074 MPa,CPA-MM,T_K (measured 278.25),277.2753288
+co2-brine-57,Brine5#44 1.351 MPa,CPA-MM,T_K (measured 261.35),261.1137149
+co2-brine-57,Brine5#45 2.096 MPa,CPA-MM,T_K (measured 264.95),264.4493954
+co2-brine-57,Brine5#46 7.998 MPa,CPA-MM,T_K (measured 267.65),267.2880714
+co2-brine-57,Brine5#47 15.582 MPa,CPA-MM,T_K (measured 268.55),267.9391313
+co2-brine-57,Brine5#48 22.346 MPa,CPA-MM,T_K (measured 269.15),268.4643026
+co2-brine-57,Brine5#49 29.158 MPa,CPA-MM,T_K (measured 269.65),268.9550387
+co2-brine-57,Brine5#50 38.728 MPa,CPA-MM,T_K (measured 270.65),269.5951233
+co2-brine-57,Brine6#51 1.696 MPa,CPA-MM,T_K (measured 259.45),256.7611363
+co2-brine-57,Brine6#52 2.537 MPa,CPA-MM,T_K (measured 261.65),259.1053020
+co2-brine-57,Brine6#53 13.376 MPa,CPA-MM,T_K (measured 262.75),259.9885711
+co2-brine-57,Brine6#54 16.823 MPa,CPA-MM,T_K (measured 263.05),260.2418560
+co2-brine-57,Brine6#55 22.387 MPa,CPA-MM,T_K (measured 263.45),260.6305159
+co2-brine-57,Brine6#56 33.708 MPa,CPA-MM,T_K (measured 264.05),261.3609971
+co2-brine-57,Brine6#57 42.665 MPa,CPA-MM,T_K (measured 264.65),261.8943905

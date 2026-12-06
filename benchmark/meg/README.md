@@ -19,3 +19,11 @@ composition-dependent 1.31, composition-dependent + T 1.30.
 
 On the 61 methane + MEG points, the selected composition-dependent pair gives 0.442 K (was 0.719 K;
 MultiFlash 0.419 K).
+
+## Review checks (equinor/neqsim#5621)
+
+`review/MegReviewChecks.java` and `review/TegBubble.java` run the same checks against NeqSim master and the PR build:
+component order, ion-free e-CPA vs SRK-CPA, the existing asymmetric pairs (MEG–methane, TEG–methane, TEG–water,
+TEG–MEG) and the 57 CO2 hydrate controls in brine. Results are in `review/checks_master.csv`, `review/checks_pr.csv`,
+`review/teg_nm.csv` (master) and `review/teg_neqsim.csv` (PR). Water + TEG data: `review/teg_water_85kPa.csv`
+(Mostafazadeh et al. 2009, NIST ThermoML).

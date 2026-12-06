@@ -12,3 +12,7 @@ benchmark/meg/issue-methane-water-MEG.csv
 benchmark/meg/semenov_new.csv
 benchmark/meg/semenov_run.log
 benchmark/meg/results_*.csv
+benchmark/meg/review/out_*/
+benchmark/meg/review/err_*.txt
+benchmark/meg/review/new_tests.java.txt
+benchmark/meg/srk_cpa_meg_assessment_check.csv

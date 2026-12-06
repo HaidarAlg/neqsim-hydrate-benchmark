@@ -107,3 +107,17 @@ the MEG points to 1.0 K of measurement, tightened from 1.5 K.
   `CHANGELOG_AGENT_NOTES.md`.
 - New data: `src/test/resources/neqsim/thermo/mixingrule/cpa-meg-water/kamihama-2012.csv`, with its source and
   ThermoML digest.
+
+## Review follow-up (6 December 2026, commit 69d4524)
+
+- **Component order:** results do not depend on it (new test `resultsDoNotDependOnComponentOrder`).
+- **e-CPA vs SRK-CPA:** ion-free e-CPA equals SRK-CPA and CPA-MM for MEG and TEG (new test
+  `ionFreeElectrolyteCpaMatchesSrkCpa`).
+- **Existing asymmetric pairs:** SRK-CPA and CPA-MM TEG results are unchanged. e-CPA now uses the TEG–water and
+  TEG–methane pairs, which changes its TEG contactor results by 7 % for water in the gas and 13 % for dissolved
+  methane. On the 11 water-rich points of the water + TEG bubble temperatures at 85 kPa (Mostafazadeh et al. 2009,
+  added; not fitted), the e-CPA error falls from 3.84 to 1.59 K.
+- **#5406:** the 40 frozen states give a byte-identical CSV on master and this branch. The 57 CO2 hydrate controls
+  are unchanged at every point.
+- **Reactive brines and MEG process tests:** 48 reactive classes and 15 MEG process classes, 542 tests, 0 failures
+  on both builds.
